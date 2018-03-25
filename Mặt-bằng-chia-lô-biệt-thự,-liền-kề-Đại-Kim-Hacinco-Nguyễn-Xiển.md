@@ -54,6 +54,9 @@ Khu biệt thự TT4B gồm có 11 lô có diện tích từ 128,8m2 – 237,6m2
 MẶT BẰNG CHI TIẾT KHU LIỀN KỀ ĐẠI KIM HACINCO NGUYỄN XIỂN
 Khu liền kề Đai Kim Hacinco được quy hoạch xây dựng trên các lô đất TT4A, TT5, TT6 và TT7 của dự án Hacinco Nguyễn Xiển. Có diện tích từ 63m2 – 242,9m2, xây cao 4,5 tầng theo lối kiến trúc hiện tân cổ điển sang trọng.
 
+***
+
+Xem thêm : [Mặt bằng chia lô biệt thự, liền kề Đại Kim Hacinco Nguyễn Xiển](https://www.linkedin.com/pulse/m%E1%BA%B7t-b%E1%BA%B1ng-chia-l%C3%B4-bi%E1%BB%87t-th%E1%BB%B1-li%E1%BB%81n-k%E1%BB%81-%C4%91%E1%BA%A1i-kim-hacinco-nguy%E1%BB%85n-seo-hud/)
 vị trí chung cư ct4 đại kim
 
 Mặt bằng chi tiết khu liền kề TT4A Đại Kim Hacinco

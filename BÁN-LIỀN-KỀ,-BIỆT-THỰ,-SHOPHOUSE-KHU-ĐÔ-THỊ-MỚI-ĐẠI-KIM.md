@@ -43,6 +43,9 @@ Giá bán: liên hệ trực tiếp
 Hotline: 0983.55.33.44 – 0902.25.40.40
 Vị trí khu đô thị mới Đại Kim
 Dự án Đại Kim tọa lạc tại vị trí đắc địa tại cửa ngõ phía Tây Nam của thủ đô, ngay trên mặt đường Nguyễn Xiển với đặc điểm vị trí như sau:
+
+_Xem thêm : _ [TỔNG QUAN DỰ ÁN KHU ĐÔ THỊ ĐẠI KIM - ATHENA FULLAND ĐẠI KIM](https://www.linkedin.com/pulse/t%25E1%25BB%2595ng-quan-d%25E1%25BB%25B1-%25C3%25A1n-khu-%25C4%2591%25C3%25B4-th%25E1%25BB%258B-%25C4%2591%25E1%25BA%25A1i-kim-athena-fulland-seo-hud/)
+
 Mặt chính hướng Tây Nam của dự án: tiếp giáp Đường Nguyễn Xiển – Khu đô thị The manor central park.
 Phía Tây Bắc: Giáp liền kề dự án Tây Nam Kim Giang.
 Phía Đông Bắc : song song đường Kim giang rộng 25m, tiếp giáp khu đô thị Định Công mở rộng.
